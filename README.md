@@ -25,11 +25,14 @@ I build clean, reliable web solutions and specialize in diagnosing and fixing bu
 
 ## What I Do
 
-- **WordPress Bug Fixes** — Theme conflicts, plugin errors, white screens, hook/filter issues
-- **Shopify Fixes** — Liquid template bugs, checkout flow problems, app conflicts, theme customization
-- **WooCommerce Debugging** — Payment gateway issues, cart/checkout errors, inventory glitches
-- **Performance Optimization** — Page speed, database query optimization, asset loading
-- **Accessibility Fixes** — WCAG compliance, keyboard navigation, screen reader compatibility
+- **WordPress Bug Fixes** — Theme conflicts, plugin errors, white screens, PHP debugging
+- **Speed Optimization** — Core Web Vitals, bloatware removal, caching, 90+ PageSpeed scores
+- **Security & Malware** — Malware removal, backdoor detection, security hardening
+- **Site Migrations** — Zero-downtime hosting migrations with full SEO preservation
+- **WooCommerce** — Payment gateway issues, checkout errors, filter logic, inventory
+- **Accessibility** — WCAG 2.1 AA compliance, ARIA fixes, Axe-core remediation
+- **Shopify** — Liquid template fixes, theme bugs, cart drawer issues
+- **Figma to WordPress** — Pixel-perfect Elementor builds with clean, performant code
 
 ---
 
@@ -37,9 +40,12 @@ I build clean, reliable web solutions and specialize in diagnosing and fixing bu
 
 | Repository | Description |
 |---|---|
-| [wordpress-bug-fix-toolkit](https://github.com/ehonep/wordpress-bug-fix-toolkit) | Reusable fixes and diagnostic snippets for common WordPress issues |
-| [woocommerce-accessibility-fixes](https://github.com/ehonep/woocommerce-accessibility-fixes) | WCAG-compliant patches and improvements for WooCommerce stores |
-| [shopify-quick-fixes](https://github.com/ehonep/shopify-quick-fixes) | Targeted Liquid snippets and JS fixes for recurring Shopify problems |
+| [wordpress-bug-fix-toolkit](https://github.com/ehonep/wordpress-bug-fix-toolkit) | PHP, JS & CSS fixes for common WordPress issues |
+| [wordpress-speed-optimization](https://github.com/ehonep/wordpress-speed-optimization) | Scripts for achieving 90+ PageSpeed scores |
+| [wordpress-malware-removal-toolkit](https://github.com/ehonep/wordpress-malware-removal-toolkit) | Malware detection, removal & prevention tools |
+| [wordpress-migration-checklist](https://github.com/ehonep/wordpress-migration-checklist) | Zero-downtime migration with SEO preservation |
+| [woocommerce-accessibility-fixes](https://github.com/ehonep/woocommerce-accessibility-fixes) | WCAG 2.1 AA fixes for WooCommerce & Elementor |
+| [shopify-quick-fixes](https://github.com/ehonep/shopify-quick-fixes) | Liquid, JS & CSS fixes for Shopify themes |
 
 ---
 
